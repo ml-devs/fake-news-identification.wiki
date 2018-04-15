@@ -1,0 +1,20 @@
+Datasets to review
+https://www.kaggle.com/mrisdal/fake-news
+https://www.kaggle.com/jruvika/fake-news-detection
+LIAR dataset: https://www.cs.ucsb.edu/william/data/liar_dataset.zip
+http://www.opensources.co/
+
+Repos to review
+https://github.com/yanglinfang/W266FakeNewsIdentification
+https://github.com/uclmr/fakenewschallenge
+BS Detector: https://github.com/bs-detector/bs-detector
+https://github.com/KaiDMML/FakeNewsNet
+https://github.com/aldengolab/fake-news-detection
+https://github.com/sumeetkr/AwesomeFakeNews
+https://github.com/GeorgeMcIntire/fake_real_news_dataset
+
+Articles to review
+https://www.cs.ucsb.edu/~william/papers/acl2017.pdf
+https://arxiv.org/pdf/1708.01967.pdf
+https://arxiv.org/pdf/1712.07709.pdf
+https://www.kdnuggets.com/2017/10/guide-fake-news-detection-social-media.html
