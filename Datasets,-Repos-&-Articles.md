@@ -18,3 +18,4 @@
 * https://arxiv.org/pdf/1708.01967.pdf
 * https://arxiv.org/pdf/1712.07709.pdf
 * https://www.kdnuggets.com/2017/10/guide-fake-news-detection-social-media.html
+* https://www.kdnuggets.com/2017/04/machine-learning-fake-news-accuracy.html
