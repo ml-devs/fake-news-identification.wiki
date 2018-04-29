@@ -20,3 +20,6 @@
 * https://www.kdnuggets.com/2017/10/guide-fake-news-detection-social-media.html
 * https://www.kdnuggets.com/2017/04/machine-learning-fake-news-accuracy.html
 * https://towardsdatascience.com/i-trained-fake-news-detection-ai-with-95-accuracy-and-almost-went-crazy-d10589aa57c
+
+# Sites to review
+* https://machinebox.io/
