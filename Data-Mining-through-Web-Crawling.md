@@ -6,3 +6,7 @@ awesome-crawler - https://github.com/BruceDone/awesome-crawler
 Scrapy - https://scrapy.org, https://github.com/scrapy
 
 Newspaper - https://github.com/codelucas/newspaper, http://newspaper.readthedocs.io/en/latest
+
+
+## In Java
+Nutch - http://nutch.apache.org
