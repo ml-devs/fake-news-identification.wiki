@@ -10,3 +10,5 @@ spaCy - https://spacy.io/usage/spacy-101, https://spacy.io/universe, https://spa
 AllenNLP (built on PyTorch and spaCy) - http://allennlp.org, http://demo.allennlp.org/textual-entailment, http://allenai.org
 
 Pattern - https://www.clips.uantwerpen.be/software, https://www.clips.uantwerpen.be/datasets, https://www.clips.uantwerpen.be/public-scripts, https://github.com/clips, https://textgain.com
+
+Stanford CoreNLP - https://stanfordnlp.github.io/CoreNLP/index.html
