@@ -2,7 +2,7 @@
 * https://webhose.io/datasets/
 * https://www.kaggle.com/mrisdal/fake-news
 * https://www.kaggle.com/jruvika/fake-news-detection
-* LIAR dataset: https://www.cs.ucsb.edu/william/data/liar_dataset.zip
+* https://www.cs.ucsb.edu/william/data/liar_dataset.zip
 * http://www.opensources.co/
 
 ## Repos to review
