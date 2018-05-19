@@ -1,1 +1,1 @@
-1. [Google+](https://github.com/ml-devs/fake-news-identification/wiki/Google-APIs)
+1. [Google+](https://github.com/ml-devs/fake-news-identification/wiki/Google-Plus)
