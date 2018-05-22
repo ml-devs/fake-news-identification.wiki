@@ -1,6 +1,5 @@
 "Tumblr API docs":https://www.tumblr.com/docs/en/api/v2#auth
 "Tumblr console to check apis":https://api.tumblr.com/console/calls/blog/posts
-"Google APIs Client Libraries":https://developers.google.com/+/downloads
 "Tumblr Client Library for Python":https://github.com/tumblr/pytumblr  
 "Tumblr Register application page for users":https://www.tumblr.com/oauth/register
 
@@ -14,7 +13,7 @@ Example: www.davidslog.com
 ***
 
 Query Blogs by tags: https://api.tumblr.com/v2/tagged?tag={karnataka%20election}&api_key={api_Key}
-
+This api response will contain multiple blogs with multiple blog id.
 *Response*
 
 ***
