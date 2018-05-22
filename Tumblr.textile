@@ -1,0 +1,357 @@
+"Tumblr API docs":https://www.tumblr.com/docs/en/api/v2#auth
+"Tumblr console to check apis":https://api.tumblr.com/console/calls/blog/posts
+"Google APIs Client Libraries":https://developers.google.com/+/downloads
+"Tumblr Client Library for Python":https://github.com/tumblr/pytumblr  
+"Tumblr Register application page for users":https://www.tumblr.com/oauth/register
+
+Each blog has a unique hostname. The hostname can be standard or custom.
+Standard hostname: the blog short name + .tumblr.com.
+Example: http://penn-state-university.tumblr.com/
+
+Custom hostname: Anything at all, as determined by a DNS CNAME entry.
+Example: www.davidslog.com
+
+***
+
+Query Blogs by tags: https://api.tumblr.com/v2/tagged?tag={karnataka%20election}&api_key={api_Key}
+
+*Response*
+
+***
+
+<pre><code>
+{
+  "meta": {
+    "status": 200,
+    "msg": "OK"
+  },
+  "response": [
+    {
+      "type": "photo",
+      "blog_name": "0samjha",
+      "id": 174144108630,
+      "post_url": "https://0samjha.tumblr.com/post/174144108630",
+      "slug": "",
+      "date": "2018-05-22 12:09:27 GMT",
+      "timestamp": 1526990967,
+      "state": "published",
+      "format": "html",
+      "reblog_key": "wmZLs0GA",
+      "tags": [
+        "meme",
+        "karnataka election",
+        "arre",
+        "Netflix",
+        "narcos",
+        "drama",
+        "congress",
+        "inc",
+        "bjp",
+        "namo",
+        "narendra modi",
+        "India",
+        "indian politics",
+        "jds",
+        "raga",
+        "rahul gandhi"
+      ],
+      "short_url": "https://tmblr.co/ZGzrbj2YBp3XM",
+      "summary": "",
+      "is_blocks_post_format": false,
+      "recommended_source": null,
+      "recommended_color": null,
+      "note_count": 1,
+      "caption": "",
+      "reblog": {
+        "comment": "",
+        "tree_html": ""
+      },
+      "trail": [],
+      "image_permalink": "https://0samjha.tumblr.com/image/174144108630",
+      "photos": [
+        {
+          "caption": "",
+          "original_size": {
+            "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_1280.png",
+            "width": 720,
+            "height": 1186
+          },
+          "alt_sizes": [
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_1280.png",
+              "width": 720,
+              "height": 1186
+            },
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_540.png",
+              "width": 492,
+              "height": 810
+            },
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_500.png",
+              "width": 455,
+              "height": 750
+            },
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_400.png",
+              "width": 364,
+              "height": 600
+            },
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_250.png",
+              "width": 243,
+              "height": 400
+            },
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_100.png",
+              "width": 100,
+              "height": 165
+            },
+            {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_75sq.png",
+              "width": 75,
+              "height": 75
+            }
+          ]
+        }
+      ],
+      "can_like": false,
+      "can_reblog": false,
+      "can_send_in_message": true,
+      "can_reply": false,
+      "display_avatar": true
+    }
+  ]
+}
+
+</code></pre>
+***
+
+Tumblr Get Blog Info: https://api.tumblr.com/v2/blog/{penn-state-university.tumblr.com}/info?api_key={api_Key}
+*Response*
+
+***
+
+<pre><code>
+
+{
+   "meta":{
+      "status":200,
+      "msg":"OK"
+   },
+   "response":{
+      "blog":{
+         "ask":true,
+         "ask_anon":false,
+         "ask_page_title":"Questions, anyone? ",
+         "can_subscribe":false,
+         "description":"WE ARE the (official) Penn State University Tumblr covering STEM and STEAM research discoveries, events and news from around Penn State and beyond!",
+         "is_adult":false,
+         "is_nsfw":false,
+         "likes":310,
+         "name":"penn-state-university",
+         "posts":2102,
+         "reply_conditions":"3",
+         "share_likes":true,
+         "subscribed":false,
+         "title":"Penn State",
+         "total_posts":2102,
+         "updated":1526706005,
+         "url":"http://penn-state-university.tumblr.com/",
+         "is_optout_ads":false
+      }
+   }
+}
+</code></pre>
+
+***
+
+Tumblr Get Detailed Blog Info: https://api.tumblr.com/v2/blog/{penn-state-university.tumblr.com}/posts/text?notes_info=true&api_key={api_Key}
+*Response*
+
+***
+
+<pre><code>
+
+{
+  "meta": {
+    "status": 200,
+    "msg": "OK"
+  },
+  "response": {
+    "blog": {
+      "ask": true,
+      "ask_anon": false,
+      "ask_page_title": "Ask Us Anything",
+      "can_subscribe": false,
+      "description": "Explore World's Trending Viral Stories, Popular Contents, Entertainment Media News",
+      "is_adult": false,
+      "is_nsfw": false,
+      "likes": 1,
+      "name": "entertales",
+      "posts": 1719,
+      "reply_conditions": "3",
+      "share_likes": true,
+      "subscribed": false,
+      "title": "ENTERTALES",
+      "total_posts": 1719,
+      "updated": 1527015306,
+      "url": "https://entertales.tumblr.com/",
+      "is_optout_ads": false
+    },
+    "posts": [
+      {
+        "type": "text",
+        "blog_name": "entertales",
+        "id": 160546606120,
+        "post_url": "https://entertales.tumblr.com/post/160546606120/tech-mahindra-to-lay-off-around-1500-employees",
+        "slug": "tech-mahindra-to-lay-off-around-1500-employees",
+        "date": "2017-05-11 11:12:01 GMT",
+        "timestamp": 1494501121,
+        "state": "published",
+        "format": "html",
+        "reblog_key": "NE88OOjy",
+        "tags": [
+          "layoffs",
+          "cognizant",
+          "tech mahindra",
+          "infosys",
+          "wipro",
+          "mnc",
+          "multinationals",
+          "recession"
+        ],
+        "short_url": "https://tmblr.co/Z-i-Ng2LXKime",
+        "summary": "Tech Mahindra To Lay Off Around 1500 Employees After Cognizant, Wipro And Infosys",
+        "is_blocks_post_format": false,
+        "recommended_source": null,
+        "recommended_color": null,
+        "note_count": 0,
+        "title": "Tech Mahindra To Lay Off Around 1500 Employees After Cognizant, Wipro And Infosys",
+        "body": "<p>Following in the footsteps of its rivals Infosys, Wipro and Cognizant, now IT major Tech Mahindra is also planning to lay off nearly 1000-1500 employees.</p><p>Employees have started seeking government intervention to save their jobs.</p><p>The Forum for IT Employees (FITE) filed a petition with the labour commissioner in Tamil Nadu and Telangana.</p><hr><blockquote><p>“We demand the state and central government intervention to stop the illegal termination of Cognizant employee’s with immediate effect, reinstate all the affected employees, restore the normalcy in work environment affected by illegal terminations,” FITE said.</p></blockquote><figure class=\"tmblr-full\" data-orig-height=\"654\" data-orig-width=\"1024\"><img src=\"https://78.media.tumblr.com/65dd2e48dbece717cff63a3a4bda2a8e/tumblr_inline_opscfimoRA1urtc4p_540.png\" data-orig-height=\"654\" data-orig-width=\"1024\"/></figure><blockquote><p>Tech Mahindra said &ldquo;We have a process of weeding out bottom performers every year and this year is no different.&rdquo;</p></blockquote><p>The move closely followed similar downsizing by IT majors Wipro and Cognizant, as automation and increased protectionist policies by the US have forced the Indian firms to trim work force. Companies are working towards reducing their dependence on work visas and instead hiring more locals to ensure continuity of work for clients, even though it impacts their margins.</p><hr><figure class=\"tmblr-full\" data-orig-height=\"450\" data-orig-width=\"677\"><img src=\"https://78.media.tumblr.com/6747431aed8bd174a2d5d3ea8c21db41/tumblr_inline_opscei0Gpr1urtc4p_540.png\" data-orig-height=\"450\" data-orig-width=\"677\"/></figure><p>Analysts said that the tightening of the visa regime in many countries would impact IT companies and due to fast shifting towards new digital services, IT companies are struggling with lower growth.</p><p><a href=\"https://www.entertales.com/cognizant-top-executives-quit/\" target=\"_blank\">Last week, the US-based Cognizant had rolled out a voluntary separation programme by offering 9 months of salary</a>.</p>",
+        "reblog": {
+          "comment": "<p>Following in the footsteps of its rivals Infosys, Wipro and Cognizant, now IT major Tech Mahindra is also planning to lay off nearly 1000-1500 employees.</p><p>Employees have started seeking government intervention to save their jobs.</p><p>The Forum for IT Employees (FITE) filed a petition with the labour commissioner in Tamil Nadu and Telangana.</p><hr><blockquote><p>“We demand the state and central government intervention to stop the illegal termination of Cognizant employee’s with immediate effect, reinstate all the affected employees, restore the normalcy in work environment affected by illegal terminations,” FITE said.</p></blockquote><figure class=\"tmblr-full\" data-orig-height=\"654\" data-orig-width=\"1024\"><img src=\"https://78.media.tumblr.com/65dd2e48dbece717cff63a3a4bda2a8e/tumblr_inline_opscfimoRA1urtc4p_540.png\" data-orig-height=\"654\" data-orig-width=\"1024\"></figure><blockquote><p>Tech Mahindra said “We have a process of weeding out bottom performers every year and this year is no different.”</p></blockquote><p>The move closely followed similar downsizing by IT majors Wipro and Cognizant, as automation and increased protectionist policies by the US have forced the Indian firms to trim work force. Companies are working towards reducing their dependence on work visas and instead hiring more locals to ensure continuity of work for clients, even though it impacts their margins.</p><hr><figure class=\"tmblr-full\" data-orig-height=\"450\" data-orig-width=\"677\"><img src=\"https://78.media.tumblr.com/6747431aed8bd174a2d5d3ea8c21db41/tumblr_inline_opscei0Gpr1urtc4p_540.png\" data-orig-height=\"450\" data-orig-width=\"677\"></figure><p>Analysts said that the tightening of the visa regime in many countries would impact IT companies and due to fast shifting towards new digital services, IT companies are struggling with lower growth.</p><p><a href=\"https://www.entertales.com/cognizant-top-executives-quit/\" target=\"_blank\">Last week, the US-based Cognizant had rolled out a voluntary separation programme by offering 9 months of salary</a>.</p>",
+          "tree_html": ""
+        },
+        "trail": [
+          {
+            "blog": {
+              "name": "entertales",
+              "active": true,
+              "theme": {
+                "avatar_shape": "square",
+                "background_color": "#000000",
+                "body_font": "Helvetica Neue",
+                "header_bounds": 0,
+                "header_image": "https://static.tumblr.com/5cfc55c670f42dcc915a2c261d5c7b3e/ue09l6g/9vuopllc2/tumblr_static_82b37jkprj0g4484kc480co84.jpg",
+                "header_image_focused": "https://static.tumblr.com/5cfc55c670f42dcc915a2c261d5c7b3e/ue09l6g/9vuopllc2/tumblr_static_82b37jkprj0g4484kc480co84_2048_v2.jpg",
+                "header_image_scaled": "https://static.tumblr.com/5cfc55c670f42dcc915a2c261d5c7b3e/ue09l6g/9vuopllc2/tumblr_static_82b37jkprj0g4484kc480co84_2048_v2.jpg",
+                "header_stretch": true,
+                "link_color": "#FFFFFF",
+                "show_avatar": true,
+                "show_description": true,
+                "show_header_image": true,
+                "show_title": true,
+                "title_color": "#43d768",
+                "title_font": "Pratt Pro",
+                "title_font_weight": "bold"
+              },
+              "share_likes": true,
+              "share_following": true,
+              "can_be_followed": true
+            },
+            "post": {
+              "id": "160546606120"
+            },
+            "content_raw": "<p>Following in the footsteps of its rivals Infosys, Wipro and Cognizant, now IT major Tech Mahindra is also planning to lay off nearly 1000-1500 employees.</p><p>Employees have started seeking government intervention to save their jobs.</p><p>The Forum for IT Employees (FITE) filed a petition with the labour commissioner in Tamil Nadu and Telangana.</p><hr><blockquote><p>“We demand the state and central government intervention to stop the illegal termination of Cognizant employee’s with immediate effect, reinstate all the affected employees, restore the normalcy in work environment affected by illegal terminations,” FITE said.</p></blockquote><figure class=\"tmblr-full\" data-orig-height=\"654\" data-orig-width=\"1024\"><img src=\"https://78.media.tumblr.com/65dd2e48dbece717cff63a3a4bda2a8e/tumblr_inline_opscfimoRA1urtc4p_540.png\" data-orig-height=\"654\" data-orig-width=\"1024\"></figure><blockquote><p>Tech Mahindra said “We have a process of weeding out bottom performers every year and this year is no different.”</p></blockquote><p>The move closely followed similar downsizing by IT majors Wipro and Cognizant, as automation and increased protectionist policies by the US have forced the Indian firms to trim work force. Companies are working towards reducing their dependence on work visas and instead hiring more locals to ensure continuity of work for clients, even though it impacts their margins.</p><hr><figure class=\"tmblr-full\" data-orig-height=\"450\" data-orig-width=\"677\"><img src=\"https://78.media.tumblr.com/6747431aed8bd174a2d5d3ea8c21db41/tumblr_inline_opscei0Gpr1urtc4p_540.png\" data-orig-height=\"450\" data-orig-width=\"677\"></figure><p>Analysts said that the tightening of the visa regime in many countries would impact IT companies and due to fast shifting towards new digital services, IT companies are struggling with lower growth.</p><p><a href=\"https://www.entertales.com/cognizant-top-executives-quit/\" target=\"_blank\">Last week, the US-based Cognizant had rolled out a voluntary separation programme by offering 9 months of salary</a>.</p>",
+            "content": "<p>Following in the footsteps of its rivals Infosys, Wipro and Cognizant, now IT major Tech Mahindra is also planning to lay off nearly 1000-1500 employees.</p><p>Employees have started seeking government intervention to save their jobs.</p><p>The Forum for IT Employees (FITE) filed a petition with the labour commissioner in Tamil Nadu and Telangana.</p><hr /><blockquote><p>&ldquo;We demand the state and central government intervention to stop the illegal termination of Cognizant employee&rsquo;s with immediate effect, reinstate all the affected employees, restore the normalcy in work environment affected by illegal terminations,&rdquo; FITE said.</p></blockquote><figure class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/65dd2e48dbece717cff63a3a4bda2a8e/tumblr_inline_opscfimoRA1urtc4p_540.png\" class=\"\"/></figure><blockquote><p>Tech Mahindra said &ldquo;We have a process of weeding out bottom performers every year and this year is no different.&rdquo;</p></blockquote><p>The move closely followed similar downsizing by IT majors Wipro and Cognizant, as automation and increased protectionist policies by the US have forced the Indian firms to trim work force. Companies are working towards reducing their dependence on work visas and instead hiring more locals to ensure continuity of work for clients, even though it impacts their margins.</p><hr /><figure class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/6747431aed8bd174a2d5d3ea8c21db41/tumblr_inline_opscei0Gpr1urtc4p_540.png\" class=\"\"/></figure><p>Analysts said that the tightening of the visa regime in many countries would impact IT companies and due to fast shifting towards new digital services, IT companies are struggling with lower growth.</p><p><a href=\"https://www.entertales.com/cognizant-top-executives-quit/\" target=\"_blank\">Last week, the US-based Cognizant had rolled out a voluntary separation programme by offering 9 months of salary</a>.</p>",
+            "is_current_item": true,
+            "is_root_item": true
+          }
+        ],
+        "can_like": false,
+        "can_reblog": false,
+        "can_send_in_message": true,
+        "can_reply": false,
+        "display_avatar": true
+      },
+      {
+        "type": "text",
+        "blog_name": "entertales",
+        "id": 160434890015,
+        "post_url": "https://entertales.tumblr.com/post/160434890015/indianinventions",
+        "slug": "indianinventions",
+        "date": "2017-05-08 06:48:47 GMT",
+        "timestamp": 1494226127,
+        "state": "published",
+        "format": "html",
+        "reblog_key": "aKP8LJv2",
+        "tags": [
+          "indianinventions",
+          "inventions",
+          "proudtobeindian",
+          "proudindian",
+          "exceptionally",
+          "exceptionalinventions"
+        ],
+        "short_url": "https://tmblr.co/Z-i-Ng2LQgYKV",
+        "summary": "10 Exceptional Inventions By Indian’s Which Will Make You Proud",
+        "is_blocks_post_format": false,
+        "recommended_source": null,
+        "recommended_color": null,
+        "note_count": 0,
+        "source_url": "https://t.umblr.com/redirect?z=https%3A%2F%2Fwww.entertales.com%2F10-exceptional-inventions-by-indians%2F&t=OTVhNTA2YmM5NzliZjVhZGVkNzRlOTg5MGFjMWRjZjE2MWI4ZjkyNCwxNjA0MzQ4OTAwMTU%3D&b=t%3A6ZjkVNMyjoEI8G82eSmMEw&p=https%3A%2F%2Fentertales.tumblr.com%2Fpost%2F160434890015%2Findianinventions",
+        "source_title": "entertales.com",
+        "title": "10 Exceptional Inventions By Indian’s Which Will Make You Proud",
+        "body": "<p>I in India, known for Innovations and Inventions. There are numerous outstanding Inventions by Indian’s. Here we picked up 10 mind-blowing findings out of all 100’s inventions.</p><h2>1. Cataract Surgery</h2><figure data-orig-width=\"736\" data-orig-height=\"565\" class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/e2f3e27a9ec795043437b1b64c5085db/tumblr_inline_opmfzeWv5E1urtc4p_540.png\" data-orig-width=\"736\" data-orig-height=\"565\"/></figure><p>Sushruta (600-512 B.C) was an Indian physician who advocated the caesarian section and removal of kidney stones and cataracts. He is the father of Anaesthesia and plastic surgery, cataract surgery.</p><hr><h2>\n\n2. Diamond Mining</h2><figure class=\"tmblr-full\" data-orig-height=\"450\" data-orig-width=\"600\"><img src=\"https://78.media.tumblr.com/76c33c221dfe09600252f99292a82b8b/tumblr_inline_opmg13uguz1urtc4p_540.png\" data-orig-height=\"450\" data-orig-width=\"600\"/></figure><p>Diamonds were first recognized and mined in central India. The Arthashastra of Kautilya mentions diamond trade in India. India remained the world&rsquo;s only source of diamonds until the discovery of diamonds in Brazil in the 18th century.</p><hr><h2>3. Earth’s Gravitation </h2><figure class=\"tmblr-full\" data-orig-height=\"479\" data-orig-width=\"638\"><img src=\"https://78.media.tumblr.com/b7e6d35631aaec456ebb083f62e83796/tumblr_inline_opmg47E2wb1urtc4p_540.png\" data-orig-height=\"479\" data-orig-width=\"638\"/></figure><p>\n\nObjects fall on the earth due to a force of attraction by the earth. Therefore, the earth, planets and constellations, moon and sun are held in orbit due to this attraction. These were said by an Indian astronomer Bhaskaracharya in surya siddhanta dated 400-500 A.D. approximately 1200 years later, 1687 A.D sir Isaac Newton rediscovered this phenomenon and called it Law of Gravity.\n\n<br/></p><hr><h2>\n\n4. Ayurvedam</h2><figure class=\"tmblr-full\" data-orig-height=\"566\" data-orig-width=\"655\"><img src=\"https://78.media.tumblr.com/284472be118c2732185cb003a2295c55/tumblr_inline_opmg5v8EAM1urtc4p_540.png\" data-orig-height=\"566\" data-orig-width=\"655\"/></figure><p>Acharya charak is known to be Ayurvedic scientist and skin specialist. He gave ayurvedic solutions to all kind of diseases and it’s mentioned in a book charak samhita.</p><hr><p>For more inventions please check the link below. Proud To Be Indian </p><p><a href=\"https://www.entertales.com/10-exceptional-inventions-by-indians/\" target=\"_blank\">https://www.entertales.com/10-exceptional-inventions-by-indians/</a><br/></p>",
+        "reblog": {
+          "comment": "<p>I in India, known for Innovations and Inventions. There are numerous outstanding Inventions by Indian’s. Here we picked up 10 mind-blowing findings out of all 100’s inventions.</p><h2>1. Cataract Surgery</h2><figure data-orig-width=\"736\" data-orig-height=\"565\" class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/e2f3e27a9ec795043437b1b64c5085db/tumblr_inline_opmfzeWv5E1urtc4p_540.png\" data-orig-width=\"736\" data-orig-height=\"565\"></figure><p>Sushruta (600-512 B.C) was an Indian physician who advocated the caesarian section and removal of kidney stones and cataracts. He is the father of Anaesthesia and plastic surgery, cataract surgery.</p><hr><h2>\n\n2. Diamond Mining</h2><figure class=\"tmblr-full\" data-orig-height=\"450\" data-orig-width=\"600\"><img src=\"https://78.media.tumblr.com/76c33c221dfe09600252f99292a82b8b/tumblr_inline_opmg13uguz1urtc4p_540.png\" data-orig-height=\"450\" data-orig-width=\"600\"></figure><p>Diamonds were first recognized and mined in central India. The Arthashastra of Kautilya mentions diamond trade in India. India remained the world’s only source of diamonds until the discovery of diamonds in Brazil in the 18th century.</p><hr><h2>3. Earth’s Gravitation </h2><figure class=\"tmblr-full\" data-orig-height=\"479\" data-orig-width=\"638\"><img src=\"https://78.media.tumblr.com/b7e6d35631aaec456ebb083f62e83796/tumblr_inline_opmg47E2wb1urtc4p_540.png\" data-orig-height=\"479\" data-orig-width=\"638\"></figure><p>\n\nObjects fall on the earth due to a force of attraction by the earth. Therefore, the earth, planets and constellations, moon and sun are held in orbit due to this attraction. These were said by an Indian astronomer Bhaskaracharya in surya siddhanta dated 400-500 A.D. approximately 1200 years later, 1687 A.D sir Isaac Newton rediscovered this phenomenon and called it Law of Gravity.\n\n<br></p><hr><h2>\n\n4. Ayurvedam</h2><figure class=\"tmblr-full\" data-orig-height=\"566\" data-orig-width=\"655\"><img src=\"https://78.media.tumblr.com/284472be118c2732185cb003a2295c55/tumblr_inline_opmg5v8EAM1urtc4p_540.png\" data-orig-height=\"566\" data-orig-width=\"655\"></figure><p>Acharya charak is known to be Ayurvedic scientist and skin specialist. He gave ayurvedic solutions to all kind of diseases and it’s mentioned in a book charak samhita.</p><hr><p>For more inventions please check the link below. Proud To Be Indian </p><p><a href=\"https://www.entertales.com/10-exceptional-inventions-by-indians/\" target=\"_blank\">https://www.entertales.com/10-exceptional-inventions-by-indians/</a><br></p>",
+          "tree_html": ""
+        },
+        "trail": [
+          {
+            "blog": {
+              "name": "entertales",
+              "active": true,
+              "theme": {
+                "avatar_shape": "square",
+                "background_color": "#000000",
+                "body_font": "Helvetica Neue",
+                "header_bounds": 0,
+                "header_image": "https://static.tumblr.com/5cfc55c670f42dcc915a2c261d5c7b3e/ue09l6g/9vuopllc2/tumblr_static_82b37jkprj0g4484kc480co84.jpg",
+                "header_image_focused": "https://static.tumblr.com/5cfc55c670f42dcc915a2c261d5c7b3e/ue09l6g/9vuopllc2/tumblr_static_82b37jkprj0g4484kc480co84_2048_v2.jpg",
+                "header_image_scaled": "https://static.tumblr.com/5cfc55c670f42dcc915a2c261d5c7b3e/ue09l6g/9vuopllc2/tumblr_static_82b37jkprj0g4484kc480co84_2048_v2.jpg",
+                "header_stretch": true,
+                "link_color": "#FFFFFF",
+                "show_avatar": true,
+                "show_description": true,
+                "show_header_image": true,
+                "show_title": true,
+                "title_color": "#43d768",
+                "title_font": "Pratt Pro",
+                "title_font_weight": "bold"
+              },
+              "share_likes": true,
+              "share_following": true,
+              "can_be_followed": true
+            },
+            "post": {
+              "id": "160434890015"
+            },
+            "content_raw": "<p>I in India, known for Innovations and Inventions. There are numerous outstanding Inventions by Indian’s. Here we picked up 10 mind-blowing findings out of all 100’s inventions.</p><h2>1. Cataract Surgery</h2><figure data-orig-width=\"736\" data-orig-height=\"565\" class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/e2f3e27a9ec795043437b1b64c5085db/tumblr_inline_opmfzeWv5E1urtc4p_540.png\" data-orig-width=\"736\" data-orig-height=\"565\"></figure><p>Sushruta (600-512 B.C) was an Indian physician who advocated the caesarian section and removal of kidney stones and cataracts. He is the father of Anaesthesia and plastic surgery, cataract surgery.</p><hr><h2>\n\n2. Diamond Mining</h2><figure class=\"tmblr-full\" data-orig-height=\"450\" data-orig-width=\"600\"><img src=\"https://78.media.tumblr.com/76c33c221dfe09600252f99292a82b8b/tumblr_inline_opmg13uguz1urtc4p_540.png\" data-orig-height=\"450\" data-orig-width=\"600\"></figure><p>Diamonds were first recognized and mined in central India. The Arthashastra of Kautilya mentions diamond trade in India. India remained the world’s only source of diamonds until the discovery of diamonds in Brazil in the 18th century.</p><hr><h2>3. Earth’s Gravitation </h2><figure class=\"tmblr-full\" data-orig-height=\"479\" data-orig-width=\"638\"><img src=\"https://78.media.tumblr.com/b7e6d35631aaec456ebb083f62e83796/tumblr_inline_opmg47E2wb1urtc4p_540.png\" data-orig-height=\"479\" data-orig-width=\"638\"></figure><p>\n\nObjects fall on the earth due to a force of attraction by the earth. Therefore, the earth, planets and constellations, moon and sun are held in orbit due to this attraction. These were said by an Indian astronomer Bhaskaracharya in surya siddhanta dated 400-500 A.D. approximately 1200 years later, 1687 A.D sir Isaac Newton rediscovered this phenomenon and called it Law of Gravity.\n\n<br></p><hr><h2>\n\n4. Ayurvedam</h2><figure class=\"tmblr-full\" data-orig-height=\"566\" data-orig-width=\"655\"><img src=\"https://78.media.tumblr.com/284472be118c2732185cb003a2295c55/tumblr_inline_opmg5v8EAM1urtc4p_540.png\" data-orig-height=\"566\" data-orig-width=\"655\"></figure><p>Acharya charak is known to be Ayurvedic scientist and skin specialist. He gave ayurvedic solutions to all kind of diseases and it’s mentioned in a book charak samhita.</p><hr><p>For more inventions please check the link below. Proud To Be Indian </p><p><a href=\"https://www.entertales.com/10-exceptional-inventions-by-indians/\" target=\"_blank\">https://www.entertales.com/10-exceptional-inventions-by-indians/</a><br></p>",
+            "content": "<p>I in India, known for Innovations and Inventions. There are numerous outstanding Inventions by Indian&rsquo;s. Here we picked up 10 mind-blowing findings out of all 100&rsquo;s inventions.</p><h2>1. Cataract Surgery</h2><figure class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/e2f3e27a9ec795043437b1b64c5085db/tumblr_inline_opmfzeWv5E1urtc4p_540.png\" class=\"\"/></figure><p>Sushruta (600-512 B.C) was an Indian physician who advocated the caesarian section and removal of kidney stones and cataracts. He is the father of Anaesthesia and plastic surgery, cataract surgery.</p><hr /><h2>\n\n2. Diamond Mining</h2><figure class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/76c33c221dfe09600252f99292a82b8b/tumblr_inline_opmg13uguz1urtc4p_540.png\" class=\"\"/></figure><p>Diamonds were first recognized and mined in central India. The Arthashastra of Kautilya mentions diamond trade in India. India remained the world&rsquo;s only source of diamonds until the discovery of diamonds in Brazil in the 18th century.</p><hr /><h2>3. Earth&rsquo;s Gravitation&nbsp;</h2><figure class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/b7e6d35631aaec456ebb083f62e83796/tumblr_inline_opmg47E2wb1urtc4p_540.png\" class=\"\"/></figure><p>\n\nObjects fall on the earth due to a force of attraction by the earth. Therefore, the earth, planets and constellations, moon and sun are held in orbit due to this attraction. These were said by an Indian astronomer Bhaskaracharya in surya siddhanta dated 400-500 A.D. approximately 1200 years later, 1687 A.D sir Isaac Newton rediscovered this phenomenon and called it Law of Gravity.\n\n<br /></p><hr /><h2>\n\n4. Ayurvedam</h2><figure class=\"tmblr-full\"><img src=\"https://78.media.tumblr.com/284472be118c2732185cb003a2295c55/tumblr_inline_opmg5v8EAM1urtc4p_540.png\" class=\"\"/></figure><p>Acharya charak is known to be Ayurvedic scientist and skin specialist. He gave ayurvedic solutions to all kind of diseases and it&rsquo;s mentioned in a book charak samhita.</p><hr /><p>For more inventions please check the link below. Proud To Be Indian&nbsp;</p><p><a href=\"https://www.entertales.com/10-exceptional-inventions-by-indians/\" target=\"_blank\">https://www.entertales.com/10-exceptional-inventions-by-indians/</a><br /></p>",
+            "is_current_item": true,
+            "is_root_item": true
+          }
+        ],
+        "can_like": false,
+        "can_reblog": false,
+        "can_send_in_message": true,
+        "can_reply": false,
+        "display_avatar": true
+      }
+    ],
+    "total_posts": 2
+  }
+}
+</code></pre>
