@@ -4,7 +4,7 @@
 "Tumblr console to check apis":https://api.tumblr.com/console/calls/blog/posts
 "Tumblr Client Library for Python":https://github.com/tumblr/pytumblr  
 "Tumblr Register application page for users":https://www.tumblr.com/oauth/register
-"Few Tumblr url tricks": https://fieldguide.gizmodo.com/8-url-tricks-that-work-on-any-tumblr-blog-1598450719
+"Few Tumblr url tricks":https://fieldguide.gizmodo.com/8-url-tricks-that-work-on-any-tumblr-blog-1598450719
 
 Each blog has a unique hostname. The hostname can be standard or custom.
 Standard hostname: the blog short name + .tumblr.com.
