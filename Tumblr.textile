@@ -125,6 +125,168 @@ Query Blogs by tags: https://api.tumblr.com/v2/tagged?tag={karnataka%20election}
 }
 
 </code></pre>
+
+***
+
+Query Blogs by tags and blog id: https://api.tumblr.com/v2/tagged?tag={karnataka%20election}&api_key={api_Key}&id=174144108630
+
+*Response*
+
+***
+
+<pre><code>
+{
+  "meta": {
+    "status": 200,
+    "msg": "OK"
+  },
+  "response": {
+    "blog": {
+      "ask": true,
+      "ask_anon": true,
+      "ask_page_title": "Talk",
+      "can_subscribe": false,
+      "description": "writer without much words. \nmeme lord.",
+      "is_adult": false,
+      "is_nsfw": false,
+      "likes": 1,
+      "name": "0samjha",
+      "posts": 678,
+      "reply_conditions": "3",
+      "share_likes": true,
+      "submission_page_title": "Transmit Info",
+      "subscribed": false,
+      "title": "Inattentional Blindness",
+      "total_posts": 678,
+      "updated": 1527014478,
+      "url": "https://0samjha.tumblr.com/",
+      "is_optout_ads": false
+    },
+    "posts": [
+      {
+        "type": "photo",
+        "blog_name": "0samjha",
+        "id": 174144108630,
+        "post_url": "https://0samjha.tumblr.com/post/174144108630",
+        "slug": "",
+        "date": "2018-05-22 12:09:27 GMT",
+        "timestamp": 1526990967,
+        "state": "published",
+        "format": "html",
+        "reblog_key": "wmZLs0GA",
+        "tags": [
+          "meme",
+          "karnataka election",
+          "arre",
+          "Netflix",
+          "narcos",
+          "drama",
+          "congress",
+          "inc",
+          "bjp",
+          "namo",
+          "narendra modi",
+          "India",
+          "indian politics",
+          "jds",
+          "raga",
+          "rahul gandhi"
+        ],
+        "short_url": "https://tmblr.co/ZGzrbj2YBp3XM",
+        "summary": "",
+        "is_blocks_post_format": false,
+        "recommended_source": null,
+        "recommended_color": null,
+        "note_count": 1,
+        "caption": "",
+        "reblog": {
+          "comment": "",
+          "tree_html": ""
+        },
+        "trail": [],
+        "image_permalink": "https://0samjha.tumblr.com/image/174144108630",
+        "photos": [
+          {
+            "caption": "",
+            "original_size": {
+              "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_1280.png",
+              "width": 720,
+              "height": 1186
+            },
+            "alt_sizes": [
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_1280.png",
+                "width": 720,
+                "height": 1186
+              },
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_540.png",
+                "width": 492,
+                "height": 810
+              },
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_500.png",
+                "width": 455,
+                "height": 750
+              },
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_400.png",
+                "width": 364,
+                "height": 600
+              },
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_250.png",
+                "width": 243,
+                "height": 400
+              },
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_100.png",
+                "width": 100,
+                "height": 165
+              },
+              {
+                "url": "https://78.media.tumblr.com/2c5234617005e849a081dc17d84f4e06/tumblr_p94prtmeDs1uelhjpo1_75sq.png",
+                "width": 75,
+                "height": 75
+              }
+            ]
+          }
+        ],
+        "can_like": false,
+        "can_reblog": false,
+        "can_send_in_message": true,
+        "notes": [
+          {
+            "type": "reblog",
+            "timestamp": 1526997629,
+            "blog_name": "hotchocolatelover",
+            "blog_uuid": "hotchocolatelover.tumblr.com",
+            "blog_url": "https://hotchocolatelover.tumblr.com/",
+            "followed": false,
+            "avatar_shape": "square",
+            "post_id": "174146294510",
+            "reblog_parent_blog_name": "0samjha"
+          },
+          {
+            "type": "posted",
+            "timestamp": 1526990971,
+            "blog_name": "0samjha",
+            "blog_uuid": "0samjha.tumblr.com",
+            "blog_url": "https://0samjha.tumblr.com/",
+            "followed": false,
+            "avatar_shape": "circle"
+          }
+        ],
+        "can_reply": false,
+        "display_avatar": true
+      }
+    ],
+    "total_posts": 1
+  }
+}
+
+</code></pre>
+
 ***
 
 Tumblr Get Blog Info: https://api.tumblr.com/v2/blog/{penn-state-university.tumblr.com}/info?api_key={api_Key}
