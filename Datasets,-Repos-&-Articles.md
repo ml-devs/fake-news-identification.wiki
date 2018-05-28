@@ -24,3 +24,10 @@
 
 ## Sites to review
 * https://machinebox.io/
+
+## Using AWS free tier account for ML
+* https://www.analyticsvidhya.com/blog/2016/05/comprehensive-guide-ml-amazon-web-services-aws/
+
+## ML Algorithms
+* https://towardsdatascience.com/a-tour-of-the-top-10-algorithms-for-machine-learning-newbies-dde4edffae11
+* https://www.analyticsvidhya.com/blog/2015/08/comprehensive-guide-regression/ (Logistic Regression for fake news prediction)
