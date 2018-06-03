@@ -7,3 +7,4 @@ Getting Started with https://awesome-python.com
 1. [Social Media Platforms](https://github.com/ml-devs/fake-news-identification/wiki/Social-Media-Platforms)
     1. [Google+](https://github.com/ml-devs/fake-news-identification/wiki/Google-Plus)
     2. [Tumblr](https://github.com/ml-devs/fake-news-identification/wiki/Tumblr)
+    3. [Twitter](https://github.com/ml-devs/fake-news-identification/wiki/Twitter)
