@@ -14,3 +14,4 @@
 
 ## In Java
 * Stanford CoreNLP - https://stanfordnlp.github.io/CoreNLP/index.html
+* OpenNLP - https://opennlp.apache.org/
