@@ -26,10 +26,6 @@
 ## Sites to review
 * https://machinebox.io/
 
-## Using AWS free tier account for ML
-* https://www.analyticsvidhya.com/blog/2016/05/comprehensive-guide-ml-amazon-web-services-aws/ (Setting up AWS EC2 instance, applying python libraries numpy & sklearn on the IRIS dataset)
-* https://aws.amazon.com/getting-started/tutorials/backup-files-to-amazon-s3/ (Storing datasets/files on AWS S3)
-
 ## ML Algorithms
 * https://towardsdatascience.com/a-tour-of-the-top-10-algorithms-for-machine-learning-newbies-dde4edffae11
 * https://www.analyticsvidhya.com/blog/2015/08/comprehensive-guide-regression/ (Logistic Regression for fake news prediction)
