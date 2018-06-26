@@ -29,3 +29,6 @@
 ## ML Algorithms
 * https://towardsdatascience.com/a-tour-of-the-top-10-algorithms-for-machine-learning-newbies-dde4edffae11
 * https://www.analyticsvidhya.com/blog/2015/08/comprehensive-guide-regression/ (Logistic Regression for fake news prediction)
+
+## Getting started with ML
+* https://www.kaggle.com/learn/machine-learning 
